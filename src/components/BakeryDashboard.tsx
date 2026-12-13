@@ -230,7 +230,7 @@ export default function BakeryDashboard() {
           <span className="demo-label"><span />AMBIENTE DEMO</span>
           {searchOpen ? <div className="quick-search"><Icon name="search" size={17} /><input autoFocus placeholder="Buscar pedidos ou clientes" onKeyDown={(event) => { if (event.key === "Escape") setSearchOpen(false); }} /><button onClick={() => setSearchOpen(false)} aria-label="Fechar busca"><Icon name="close" size={15} /></button></div> : <button className="icon-button top-icon" onClick={() => setSearchOpen(true)} aria-label="Buscar"><Icon name="search" /></button>}
           <button className="icon-button top-icon notification-button" onClick={() => setToast("Tudo em dia: não há alertas urgentes.")} aria-label="Notificações"><Icon name="bell" /><i /></button>
-          <Link href="/loja" className="button button-store"><Icon name="external" size={16} /><span>Ver minha loja</span></Link>
+          <Link href="/" className="button button-store"><Icon name="external" size={16} /><span>Ver minha loja</span></Link>
         </div>
       </header>
 

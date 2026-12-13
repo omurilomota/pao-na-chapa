@@ -47,8 +47,9 @@ PostgreSQL no Neon (banco `padaria`). O schema fica em `src/db/schema.ts` e é a
 
 | Rota | Descrição |
 | --- | --- |
-| `/` | Vitrine e pedidos |
-| `/loja` | Experiência de loja |
+| `/` | Vitrine e pedidos (loja pública) |
+| `/painel` | Painel da padaria (uso interno) |
+| `/loja` | Redireciona para `/` (compatibilidade) |
 
 ## Testes e qualidade
 
