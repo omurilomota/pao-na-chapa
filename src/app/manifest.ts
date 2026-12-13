@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Pão na Chapa · Clube do Pão Quente",
     short_name: "Pão na Chapa",
     description: "Cardápio, pedidos próprios, fornadas e encomendas da Padaria e Doceria Pão na Chapa.",
-    start_url: "/loja",
+    start_url: "/",
     scope: "/",
     display: "standalone",
     orientation: "portrait-primary",

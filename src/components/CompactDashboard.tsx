@@ -118,7 +118,7 @@ export default function CompactDashboard() {
     </aside>
 
     <div className="c-workspace">
-      <header className="c-topbar"><button className="c-menu-button" onClick={() => setDrawer(true)} aria-label="Abrir menu"><Icon name="menu" /></button><div><strong>{viewTitle[view]}</strong><span>Junqueirópolis · SP</span></div><div className="c-top-actions"><Link href="/loja">Ver loja <Icon name="external" size={16} /></Link><span className="c-avatar">AM</span></div></header>
+      <header className="c-topbar"><button className="c-menu-button" onClick={() => setDrawer(true)} aria-label="Abrir menu"><Icon name="menu" /></button><div><strong>{viewTitle[view]}</strong><span>Junqueirópolis · SP</span></div><div className="c-top-actions"><Link href="/">Ver loja <Icon name="external" size={16} /></Link><span className="c-avatar">AM</span></div></header>
       <main className="c-main">
         <div className="c-page-head"><div><h1>{viewTitle[view]}</h1><p>{view === "overview" ? "O que precisa da sua atenção hoje." : view === "strategy" ? "Escopo e próximos passos do produto." : "Informações atualizadas da operação."}</p></div>{action && <button className="c-primary" onClick={() => setDialog(action.dialog)}><Icon name="plus" size={17} />{action.label}</button>}</div>
 
